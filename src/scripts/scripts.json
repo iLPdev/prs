@@ -37,5 +37,8 @@
   },
   {
     "name": "prs-stats"
+  },
+  {
+    "name": "prs-state-dispatcher"
   }
 ]
